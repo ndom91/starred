@@ -2918,6 +2918,7 @@
 
 ## others 
 
+- [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel) - emulation to run macOS 26.6 in WASM
 - [dmellok/tesserae-widget-arr-recently-added](https://github.com/dmellok/tesserae-widget-arr-recently-added) - Tesserae widget: newly downloaded shows + movies from Sonarr/Radarr as poster hero, wall, or list
 - [ndom91/domino-wire](https://github.com/ndom91/domino-wire) - Domino-Wire | News Aggregator
 - [fzakaria/tabernetes](https://github.com/fzakaria/tabernetes) - A Kubernetes cluster whose nodes are browser tabs
