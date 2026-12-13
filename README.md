@@ -1534,6 +1534,7 @@
 
 ## Swift 
 
+- [Azzurriii/egron](https://github.com/Azzurriii/egron) - An open source application firewall and network monitor for macOS.
 - [os6/nospeaker](https://github.com/os6/nospeaker) - make your macbook's trackpad talk using its haptic motor
 - [joeblau/subvox](https://github.com/joeblau/subvox) - 
 - [ndom91/jellyfin-random-macos-screensaver](https://github.com/ndom91/jellyfin-random-macos-screensaver) - Play a random Jellyfin item as your screensaver
@@ -1561,6 +1562,7 @@
 
 ## TypeScript 
 
+- [ndom91/AgentPot](https://github.com/ndom91/AgentPot) - Agentic Honeypot
 - [ndom91/domino-wire](https://github.com/ndom91/domino-wire) - Domino-Wire | News Aggregator
 - [connorgallopo/Tracearr](https://github.com/connorgallopo/Tracearr) - Real-time monitoring for Plex, Jellyfin, and Emby servers. Track streams, analyze playback, and detect account sharing from a single dashboard.
 - [paulirish/chrome-capture](https://github.com/paulirish/chrome-capture) - 60-120fps / 2160p tab video/audio capture from Chrome
