@@ -257,7 +257,6 @@
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [storybook](#storybook)
 - [sublime-text](#sublime-text)
@@ -465,6 +464,7 @@
 
 ## android 
 
+- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots police body cams, Flock ALPR cameras, AirTag trackers, Remote ID drones, smart glasses and fake cell towers from Blue
 - [ndom91/android-hn](https://github.com/ndom91/android-hn) - Updated Material You-based Hacker News reader and widget for Android
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang
@@ -2933,6 +2933,7 @@
 
 ## others 
 
+- [ndom91/voxel-ow](https://github.com/ndom91/voxel-ow) - Interactive Voxel Diorama of Ober-Wöllstadt
 - [ndom91/AgentPot](https://github.com/ndom91/AgentPot) - Agentic Honeypot
 - [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android) - Tessera: beautiful, easy touch screens for Home Assistant on Android now as well! Drag-and-drop editor, no YAML, no MQTT.
 - [sostk/native-jelly](https://github.com/sostk/native-jelly) - Native Jelly — A native Jellyfin client adapted from PLX Native, with a modern TV-focused interface and Jellyfin support.
@@ -3711,6 +3712,7 @@
 
 ## privacy 
 
+- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots police body cams, Flock ALPR cameras, AirTag trackers, Remote ID drones, smart glasses and fake cell towers from Blue
 - [Azzurriii/egron](https://github.com/Azzurriii/egron) - An open source application firewall and network monitor for macOS.
 - [getnopeek/nopeek-android](https://github.com/getnopeek/nopeek-android) - Real-time Bluetooth scanner that detects nearby smart glasses and VR headsets — know before you're recorded
 - [yjeanrenaud/yj_nearbyglasses](https://github.com/yjeanrenaud/yj_nearbyglasses) - attempting to detect smart glasses nearby and warn you
@@ -4409,14 +4411,6 @@
 
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI
 - [vijishmadhavan/SkinDeep](https://github.com/vijishmadhavan/SkinDeep) - Get Deinked!!
-
-## static-site-generator 
-
-- [iamgio/quarkdown](https://github.com/iamgio/quarkdown) - 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.
-- [shuding/nextra](https://github.com/shuding/nextra) - Simple, powerful and flexible site generation framework with everything you love from Next.js.
-- [nuxt/nuxt](https://github.com/nuxt/nuxt) - The full-stack Vue framework.
-- [vercel/next.js](https://github.com/vercel/next.js) - The React Framework
-- [11ty/buildawesome](https://github.com/11ty/buildawesome) - A simpler site generator. Transforms a directory of templates (of varying types) into HTML.
 
 ## statistics 
 
