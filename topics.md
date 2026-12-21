@@ -2935,6 +2935,7 @@
 
 ## others 
 
+- [ndom91/uconsole-cyberdeck](https://github.com/ndom91/uconsole-cyberdeck) - ClockworkPi uConsole Desktop and Window Manager Config
 - [JadenJSJ/yt-watch-later-tools](https://github.com/JadenJSJ/yt-watch-later-tools) - Userscript to automate removing videos from YouTube Watch Later. Say bye to "Maximum playlist size exceeded"
 - [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) - 
 - [ndom91/voxel-ow](https://github.com/ndom91/voxel-ow) - Interactive Voxel Diorama of Ober-Wöllstadt
