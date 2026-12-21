@@ -1530,7 +1530,7 @@
 
 ## Swift 
 
-- [Azzurriii/egron](https://github.com/Azzurriii/egron) - An open source application firewall and network monitor for macOS.
+- [Azzurriii/egron](https://github.com/Azzurriii/egron) - Open source firewall and network monitor for macOS.
 - [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, in one app
 - [os6/nospeaker](https://github.com/os6/nospeaker) - make your macbook's trackpad talk using its haptic motor
 - [joeblau/subvox](https://github.com/joeblau/subvox) - 
