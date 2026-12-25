@@ -310,7 +310,6 @@
 - [fractalops/fli](https://github.com/fractalops/fli) - ⚙️ FLI is a powerful command-line tool that simplifies AWS VPC Flow Logs analysis with intuitive commands, smart filtering, and automatic annotations, turning raw network data into actionable insights
 - [microsoft/typescript-go](https://github.com/microsoft/typescript-go) - Staging repo for development of native port of TypeScript
 - [icereed/paperless-gpt](https://github.com/icereed/paperless-gpt) - Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI
-- [yarlson/lnk](https://github.com/yarlson/lnk) - 🔗 Git-native dotfiles management that doesn't suck.
 - [Valkyrie00/bold-brew](https://github.com/Valkyrie00/bold-brew) - Bold Brew (bbrew) - A Homebrew TUI Manager
 - [idursun/jjui](https://github.com/idursun/jjui) - jjui is a TUI designed for interacting with the Jujutsu version control system.
 - [luskaner/ageServer](https://github.com/luskaner/ageServer) - Server (and its launcher) for AoE 1, 2, 3 (all DE), AoE 4 and AoM: RT supporting offline multiplayer, fully cross-platform and portable
@@ -482,7 +481,6 @@
 
 ## Java 
 
-- [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android) - Tessera: beautiful, easy touch screens for Home Assistant on Android now as well! Drag-and-drop editor, no YAML, no MQTT.
 - [researchxxl/syncthing-android](https://github.com/researchxxl/syncthing-android) - Syncthing-Fork - A Syncthing Wrapper for Android.
 - [nedlir/OfficerBreaker](https://github.com/nedlir/OfficerBreaker) - OOXML password remover
 - [dtinit/data-transfer-project](https://github.com/dtinit/data-transfer-project) - The Data Transfer Project makes it easy for platforms to build interoperable user data portability features. We are establishing a common framework, including data models and protocols, to enable dire
@@ -755,7 +753,7 @@
 
 ## Kotlin 
 
-- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots police body cams, Flock ALPR cameras, AirTag trackers, Remote ID drones, smart glasses and fake cell towers from Blue
+- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots body cams, patrol-car routers, e-ticket printers, Flock ALPR cameras, police radios, traffic light preemption, tracke
 - [ndom91/android-hn](https://github.com/ndom91/android-hn) - Updated Material You-based Hacker News reader and widget for Android
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [getnopeek/nopeek-android](https://github.com/getnopeek/nopeek-android) - Real-time Bluetooth scanner that detects nearby smart glasses and VR headsets — know before you're recorded
@@ -1043,6 +1041,7 @@
 
 - [ndom91/uconsole-cyberdeck](https://github.com/ndom91/uconsole-cyberdeck) - ClockworkPi uConsole Desktop and Window Manager Config
 - [Tcotl/AgentCapture](https://github.com/Tcotl/AgentCapture) - Deception-layer honeypot that captures & reverse-controls AI pentest agents — embedded decoys, prompt-injection counter-offense, MCP honeypot, conversational C2.
+- [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android) - Tessera: beautiful, easy touch screens for Home Assistant on Android now as well! Drag-and-drop editor, no YAML, no MQTT.
 - [dmellok/tesserae-widget-arr-recently-added](https://github.com/dmellok/tesserae-widget-arr-recently-added) - Tesserae widget: newly downloaded shows + movies from Sonarr/Radarr as poster hero, wall, or list
 - [travisghansen/hass-opnsense](https://github.com/travisghansen/hass-opnsense) - OPNsense integration with Home Assistant
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) - DeepInfer: High-performance, large-scale inference framework for DeepSeek models
@@ -1321,6 +1320,7 @@
 - [saidutt46/domain-check](https://github.com/saidutt46/domain-check) - Fast, universal domain availability checker - 1,200+ TLDs, pattern generation, RDAP with WHOIS fallback. CLI + Rust library + MCP server for AI agents.
 - [conikeec/mcp-probe](https://github.com/conikeec/mcp-probe) - A Model Context Protocol (MCP) client library and debugging toolkit in Rust. This foundation provides both a production-ready SDK for building MCP integrations and the core architecture for an interac
 - [richardscollin/tmux-rs](https://github.com/richardscollin/tmux-rs) - A Rust port of tmux
+- [yarlson/lnk](https://github.com/yarlson/lnk) - 🔗 Git-native dotfiles management that doesn't suck.
 - [pgdogdev/pgdog](https://github.com/pgdogdev/pgdog) - PostgreSQL connection pooler, load balancer and database sharder.
 - [casey/intermodal](https://github.com/casey/intermodal) - command-line utility for BitTorrent torrent file creation, verification, and more
 - [medialab/xan](https://github.com/medialab/xan) - The CSV magician
