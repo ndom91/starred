@@ -2947,7 +2947,7 @@
 
 ## others 
 
-- [ndom91/40c3-ical-media-viewer](https://github.com/ndom91/40c3-ical-media-viewer) - Turns your 40C3 favorites into a watchlist of recordings you can share
+- [ndom91/40c3-ics-to-playlist](https://github.com/ndom91/40c3-ics-to-playlist) - Turns your 40C3 favorites into a watchlist of recordings you can share
 - [ndom91/uconsole-cyberdeck](https://github.com/ndom91/uconsole-cyberdeck) - ClockworkPi uConsole Desktop and Window Manager Config
 - [JadenJSJ/yt-watch-later-tools](https://github.com/JadenJSJ/yt-watch-later-tools) - Userscript to automate removing videos from YouTube Watch Later. Say bye to "Maximum playlist size exceeded"
 - [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) - 
