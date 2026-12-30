@@ -20,6 +20,7 @@
 - [Dockerfile](#dockerfile)
 - [Elixir](#elixir)
 - [Elm](#elm)
+- [Fortran](#fortran)
 - [FreeMarker](#freemarker)
 - [GDScript](#gdscript)
 - [Go](#go)
@@ -107,7 +108,6 @@
 - [plp13/qman](https://github.com/plp13/qman) - A more modern man page viewer for our terminals
 - [21cncstudio/project_aura](https://github.com/21cncstudio/project_aura) - ESP32‑S3 air‑quality station with LVGL UI, MQTT, Home Assistant
 - [mariotaku/moonlight-tv](https://github.com/mariotaku/moonlight-tv) - Lightweight NVIDIA GameStream Client, for LG webOS TV and embedded devices like Raspberry Pi
-- [PlummersSoftwareLLC/Primes](https://github.com/PlummersSoftwareLLC/Primes) - Prime number projects in 100+ programming languages, to compare their speed - and their programmer's cleverness
 - [bellard/mquickjs](https://github.com/bellard/mquickjs) - Public repository of the Micro QuickJS Javascript Engine
 - [CoretechR/Zicada](https://github.com/CoretechR/Zicada) - DIY Zigbee Multisensor
 - [acsandmann/rift.lua](https://github.com/acsandmann/rift.lua) - lua client for rift-wm
@@ -255,6 +255,10 @@
 ## Elm 
 
 - [rofrol/elm-mpv-webui](https://github.com/rofrol/elm-mpv-webui) - ...is a web based user interface with controls for the mpv mediaplayer.
+
+## Fortran 
+
+- [PlummersSoftwareLLC/Primes](https://github.com/PlummersSoftwareLLC/Primes) - Prime number projects in 100+ programming languages, to compare their speed - and their programmer's cleverness
 
 ## FreeMarker 
 
@@ -1559,7 +1563,7 @@
 
 ## TypeScript 
 
-- [ndom91/40c3-ical-media-viewer](https://github.com/ndom91/40c3-ical-media-viewer) - Turns your 40C3 favorites into a watchlist of recordings you can share
+- [ndom91/40c3-ics-to-playlist](https://github.com/ndom91/40c3-ics-to-playlist) - Turns your 40C3 favorites into a watchlist of recordings you can share
 - [ndom91/AgentPot](https://github.com/ndom91/AgentPot) - Agentic Honeypot
 - [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel) - emulation to run macOS 26.6 in WASM
 - [ndom91/domino-wire](https://github.com/ndom91/domino-wire) - Domino-Wire | News Aggregator
