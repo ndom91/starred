@@ -1253,6 +1253,7 @@
 
 ## Rust 
 
+- [sunmodza/picgrep](https://github.com/sunmodza/picgrep) - Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.
 - [sostk/native-jelly](https://github.com/sostk/native-jelly) - Native Jelly — A native Jellyfin client adapted from PLX Native, with a modern TV-focused interface and Jellyfin support.
 - [ecklf/lg-luma](https://github.com/ecklf/lg-luma) - A native launcher for rooted LG webOS TVs
 - [vitosans/rail](https://github.com/vitosans/rail) - A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents
